@@ -1,16 +1,25 @@
-# flutter_thai_hotline_app
+# 🇹🇭 สายด่วน THAILAND (Thai Hotline App)
 
-A new Flutter project.
+แอปพลิเคชันรวบรวมเบอร์โทรศัพท์สายด่วนที่สำคัญในประเทศไทย แยกตามหมวดหมู่เพื่อให้ง่ายต่อการค้นหาและใช้งานในยามฉุกเฉิน ผู้ใช้สามารถกดโทรออกได้ทันทีจากภายในแอปพลิเคชัน
 
-## Getting Started
+## 📱 หมวดหมู่สายด่วน (Categories)
+- 🚗 **การเดินทาง:** กรมทางหลวงชนบท, ตำรวจทางหลวง, ข้อมูลจราจร ฯลฯ
+- 🚑 **อุบัติเหตุ-เหตุฉุกเฉิน:** เหตุด่วนเหตุร้าย, แจ้งไฟไหม้, ศูนย์เอราวัณ, เจ็บป่วยฉุกเฉิน ฯลฯ
+- 🏦 **ธนาคาร:** รวมเบอร์ติดต่อ Call Center ของธนาคารชั้นนำ
+- ⚡ **สาธารณูปโภค:** การไฟฟ้านครหลวง/ส่วนภูมิภาค, การประปา, เครือข่ายโทรศัพท์มือถือและอินเทอร์เน็ต
 
-This project is a starting point for a Flutter application.
+## ✨ ฟีเจอร์เด่น (Key Features)
+- **Direct Call:** ระบบกดปุ่มเพื่อโทรออกไปยังเบอร์สายด่วนได้ทันที (ใช้ `url_launcher`)
+- **Modern UI:** การออกแบบส่วนติดต่อผู้ใช้งานที่สวยงาม สะอาดตา และใช้งานง่าย
+- **Smooth Navigation:** ระบบแถบเมนูด้านล่าง (Bottom Navigation Bar) สำหรับสลับหมวดหมู่ได้อย่างรวดเร็ว
+- **Splash Screen:** หน้าจอโหลดเข้าแอปพลิเคชัน
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ เทคโนโลยีที่ใช้ (Tech Stack)
+- **Framework:** Flutter
+- **Language:** Dart
+- **Fonts:** Google Fonts (Kanit)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 👨‍💻 ผู้จัดทำ (Developer)
+- **ชื่อ-สกุล:** Phakkawadee Sarawan
+- **รหัสนักศึกษา:** 6635410020
+- **สถาบัน:** มหาวิทยาลัยเอเชียอาคเนย์ (Southeast Asia University)
